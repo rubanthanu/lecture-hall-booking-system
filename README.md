@@ -22,6 +22,7 @@ booking requests and organizing academic schedules.
 
 ## Project Structure
 
+```text
 lecture-hall-booking-system/
 ├── backend/
 │   ├── accounts/
@@ -46,6 +47,7 @@ lecture-hall-booking-system/
 ├── .gitignore
 ├── compose.yaml
 └── README.md
+```
 
 ## Installation
 
